@@ -1,4 +1,4 @@
-# 《Poedyssey · 红帆诗航》全局美术指导规范 (Art Direction v2.0 — Painterly + Moebius Edition)
+# 《Poedyssey · 笔岸》全局美术指导规范 (Art Direction v2.0 — Painterly + Moebius Edition)
 
 **文档用途**：Sprint 3B 视觉重构的唯一美学与技术标尺（对照 `poedyssey_prd_v1.4.md`、Maxime Heckel Painterly + Moebius 着色器体系与水下等高线规范）。  
 **适用范围**：第一章《风之岛》全五幕及全站 UI 控件。

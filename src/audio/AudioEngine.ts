@@ -93,7 +93,7 @@ function clamp01(v: number): number {
 }
 
 /**
- * Sample-accurate Web Audio engine for 《Poedyssey · 红帆诗航》.
+ * Sample-accurate Web Audio engine for 《Poedyssey · 笔岸》.
  * - 3 independent buses: music (72%), ambience (62%), sfx (86%).
  * - Seamless loop playback for WAV music & ambience assets in public/audio/.
  * - Scene-based crossfading (1.6s normal, 0.72s on dive), pause ducking,

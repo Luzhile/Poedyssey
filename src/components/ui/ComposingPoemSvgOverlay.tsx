@@ -49,7 +49,7 @@ const WORD_LABELS: Record<KeywordId, string> = {
   pingtang: '惯性',
 };
 
-const WORD_ORDER: KeywordId[] = ['linli', 'shuzhi', 'pingtang'];
+const WORD_ORDER: KeywordId[] = ['shuzhi', 'pingtang', 'linli'];
 
 const POEM_LINE_DEFS: Array<{
   pathIdx: number;

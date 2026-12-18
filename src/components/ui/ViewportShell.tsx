@@ -153,7 +153,7 @@ export function ViewportShell({ children }: { children: React.ReactNode }) {
               color: PALETTE.ultramarine,
             }}
           >
-            <h1 style={{ fontSize: '28px', marginBottom: '12px' }}>《Poedyssey · 红帆诗航》</h1>
+            <h1 style={{ fontSize: '28px', marginBottom: '12px' }}>《Poedyssey · 笔岸》</h1>
             <p style={{ maxWidth: '480px', lineHeight: 1.8 }}>
               当前浏览器未启用 WebGL2，无法呈现海面版画与水下蓝图。请使用桌面端最新版 Chrome、Edge、Firefox 或 Safari 打开。
             </p>

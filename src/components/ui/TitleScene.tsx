@@ -154,7 +154,7 @@ export function TitleScene() {
               lineHeight: 1.15,
             }}
           >
-            红帆诗航
+            笔岸
           </h1>
           <div
             style={{

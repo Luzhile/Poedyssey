@@ -90,7 +90,7 @@ export async function exportPoemCardPng({
     ctx.strokeRect(54, 796, 470, 56);
     ctx.fillStyle = PALETTE.ultramarine;
     ctx.font = '21px "Noto Serif SC", "Source Han Serif SC", serif';
-    ctx.fillText(`红帆诗航 · 《${title}》 · ${lawName}`, 76, 832);
+    ctx.fillText(`笔岸 · 《${title}》 · ${lawName}`, 76, 832);
   } else if (glCanvas && glCanvas.width > 0 && glCanvas.height > 0) {
     // Composite live 55° Kelvin-wake WebGL ocean + 6-line Songti wake poem with diagonal vermilion stamps
     ctx.drawImage(glCanvas, 0, 0, width, height);
@@ -138,7 +138,7 @@ export async function exportPoemCardPng({
     ctx.strokeRect(54, 796, 470, 56);
     ctx.fillStyle = PALETTE.ultramarine;
     ctx.font = '21px "Noto Serif SC", "Source Han Serif SC", serif';
-    ctx.fillText(`红帆诗航 · 《${title}》 · ${lawName}`, 76, 832);
+    ctx.fillText(`笔岸 · 《${title}》 · ${lawName}`, 76, 832);
   } else {
     // Dedicated silkscreen S-wake postcard when exported from ChartScene
     ctx.fillStyle = PALETTE.cobalt;
@@ -211,7 +211,7 @@ export async function exportPoemCardPng({
     ctx.strokeRect(60, 58, 460, 96);
     ctx.fillStyle = PALETTE.vermilion;
     ctx.font = '18px "Noto Serif SC", "Source Han Serif SC", serif';
-    ctx.fillText(`红帆诗航 · ${lawName}`, 84, 96);
+    ctx.fillText(`笔岸 · ${lawName}`, 84, 96);
     ctx.fillStyle = PALETTE.ultramarine;
     ctx.font = 'bold 28px "Noto Serif SC", "Source Han Serif SC", serif';
     ctx.fillText(`《${title}》`, 84, 134);

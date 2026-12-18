@@ -1,4 +1,4 @@
-# 《Poedyssey · 红帆诗航》创作过程复盘与迭代手记
+# 《Poedyssey · 笔岸》创作过程复盘与迭代手记
 
 > **一句话定位**：某位诗人的手稿散坠入海，在远海激起多处物理奇观；你乘一叶红帆渡海而行，只有大海和诗歌——读懂一处奇观，便读懂那位诗人的一首诗。  
 > **作品形态**：Web 端 2.5D 沉浸式轻交互诗意探索作品（React + Three.js / React Three Fiber + 自定义 GLSL Shader + SVG + Web Audio）  
