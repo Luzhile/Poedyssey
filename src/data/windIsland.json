@@ -1,0 +1,154 @@
+{
+  "chapterId": "island_of_wind",
+  "order": 1,
+  "title": "风之岛",
+  "subtitle": "第一处奇观坐标 · 远海北纬",
+  "chartPosition": [0.34, 0.56],
+  "law": {
+    "name": "气体重力偏转",
+    "statement": "岛域之内，所有气体的重力方向旋转90°，固体与液体不受影响：空气竖直向上奔涌成风墙，水下气泡则被偏转为水平横移。",
+    "footnote": "气体重力旋转90°：风竖直参天，底流气泡横移——可借潜行驶出边界。",
+    "shaderPreset": "wind_vertical_boundary",
+    "underwaterAnomaly": "concentric_inertia_funnel"
+  },
+  "crossing": {
+    "type": "lift_and_land",
+    "durationSec": 4
+  },
+  "underwater": {
+    "verticalControl": false,
+    "anomalies": [
+      {
+        "id": "bubbles",
+        "title": "横向气泡流",
+        "note": "气泡离缝后并未上浮，而是沿固定深度水平横移。"
+      },
+      {
+        "id": "fish_layers",
+        "title": "分层鱼群",
+        "note": "鱼群只在同一水层游动，触及上下边界即刻折返。"
+      },
+      {
+        "id": "wreck",
+        "title": "横卧沉船",
+        "note": "整艘帆船横向倾覆在礁石台上，连桅杆与残帆都水平横卧。"
+      }
+    ],
+    "revealRequires": 3,
+    "revealKeyword": "pingtang"
+  },
+  "keywords": [
+    { "id": "linli", "text": "林立", "phase": "ISLAND" },
+    { "id": "shuzhi", "text": "折返", "phase": "ISLAND" },
+    { "id": "pingtang", "text": "惯性", "phase": "UNDERWATER" }
+  ],
+  "hotspots": [
+    {
+      "id": "keeper_a",
+      "label": "守风人 · 望天者",
+      "spriteId": "keeper_left",
+      "dialogueId": "keeper_a_01",
+      "required": true
+    },
+    {
+      "id": "keeper_b",
+      "label": "守风人 · 慢行者",
+      "spriteId": "keeper_right",
+      "dialogueId": "keeper_b_01",
+      "required": true
+    },
+    {
+      "id": "cypress",
+      "label": "丝柏石阶",
+      "spriteId": "cypress",
+      "dialogueId": "cypress_01",
+      "required": false
+    },
+    {
+      "id": "windmill",
+      "label": "竖叶风车屋",
+      "spriteId": "windmill",
+      "dialogueId": "windmill_01",
+      "required": false
+    },
+    {
+      "id": "belltower",
+      "label": "拱形石钟楼",
+      "spriteId": "bell_tower",
+      "dialogueId": "bell_01",
+      "required": true
+    }
+  ],
+  "dialogues": {
+    "keeper_a_01": [
+      {
+        "speaker": "守风人",
+        "text": "风林立于岸边，海面辉映不出我们的影子。",
+        "highlight": "风林立于岸边",
+        "unlockKeyword": "linli"
+      }
+    ],
+    "keeper_b_01": [
+      {
+        "speaker": "另一位守风人",
+        "text": "我们脚踩着实地，只有空气换了方向。"
+      },
+      {
+        "speaker": "另一位守风人",
+        "text": "目光于边缘折返，竖起的风把远海挡成了一片白。",
+        "highlight": "目光于边缘折返",
+        "unlockKeyword": "shuzhi"
+      }
+    ],
+    "cypress_01": [
+      {
+        "speaker": "观察手记",
+        "text": "岸外的风越聚越厚，不透明地参天。",
+        "highlight": "不透明地参天"
+      },
+      {
+        "speaker": "观察手记",
+        "text": "丝柏的枝叶被垂直的气流扯得笔直，几乎贴着树干向上。"
+      }
+    ],
+    "windmill_01": [
+      {
+        "speaker": "风车屋的老人",
+        "text": "屋子稳稳立在石阶上，偏偏风竖着刮。稿纸记满了风向，墨早干了。"
+      }
+    ],
+    "bell_01": [
+      {
+        "speaker": "钟楼石碑",
+        "text": "风竖于岸外，浮于水面者皆为所阻。"
+      },
+      {
+        "speaker": "钟楼石碑",
+        "text": "欲去，则收帆，向下。"
+      }
+    ]
+  },
+  "poem": {
+    "wakeSpline": "assets/wind_island/wake_spline.json",
+    "lines": [
+      {
+        "pathSegment": 0,
+        "segments": [
+          { "text": "风" },
+          { "keyword": "pingtang" },
+          { "text": "在" },
+          { "keyword": "linli" },
+          { "text": "的海平面中央，" }
+        ]
+      },
+      {
+        "pathSegment": 1,
+        "segments": [
+          { "text": "时间" },
+          { "keyword": "shuzhi" },
+          { "text": "生长……" }
+        ]
+      }
+    ]
+  }
+}
